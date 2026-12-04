@@ -1,8 +1,8 @@
 [package]
 name = "armature-rhai"
-version = "0.7.0"
+version = "0.8.0"
 edition = "2024"
-rust-version = "1.94.1"
+rust-version = "1.100"
 authors = ["Joseph Quinn <quinn.josephr@proton.me>"]
 license = "Apache-2.0"
 repository = "https://github.com/quinnjr/armature-rhai"
@@ -13,7 +13,7 @@ categories = ["web-programming", "development-tools"]
 
 [dependencies]
 # Core Armature
-armature-core = { version = "0.12" }
+armature-core = { version = "0.14" }
 bytes = "1.12"
 
 # Rhai scripting engine
